@@ -1,0 +1,6 @@
+{
+  "name": "ProPlomberie France",
+  "description": "Solutions professionnelles en plomberie, chauffage, climatisation et dépannage pour particuliers et professionnels en France.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

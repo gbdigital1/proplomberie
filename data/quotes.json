@@ -1,0 +1,13 @@
+[
+  {
+    "referenceId": "PP-261211-A6B8D3",
+    "submittedAt": "2026-12-11T16:36:12.269Z",
+    "fullName": "Marie Dupuis",
+    "phone": "06 12 34 56 78",
+    "email": "marie.dupuis@exemple.fr",
+    "serviceType": "Chauffage",
+    "city": "Lyon",
+    "description": "Remplacement chaudière gaz dans appartement.",
+    "sourcePage": "/contact"
+  }
+]
